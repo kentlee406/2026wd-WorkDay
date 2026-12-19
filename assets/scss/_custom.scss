@@ -1,0 +1,11 @@
+.cr-black {
+  color: map-get($neutral-colors, 10);
+}
+// 漢堡選單 Offcanvas 占滿整頁
+#hanbugerMenu.offcanvas {
+  width: 100vw;
+  max-width: 100%;
+}
+.btn-border {
+  border: 1px solid map-get($neutral-colors, 85);
+}

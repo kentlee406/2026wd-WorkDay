@@ -26,8 +26,7 @@ $neutral-colors: (
   10: #141a1f,
 );
 
-$alpha: map-get($primary-colors, 10) alpha(0.6);
-
+$alpha: rgba(map-get($neutral-colors, 10), 0.6);
 $success-colors: (
   90: #defccf,
   40: #47c20a,
