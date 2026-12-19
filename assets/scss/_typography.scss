@@ -1,0 +1,84 @@
+$font-family-base:
+  "Inter",
+  "Noto Sans TC",
+  -apple-system,
+  "BlinkMacSystemFont",
+  "Segoe UI",
+  "Roboto",
+  "Helvetica Neue",
+  "Arial",
+  "sans-serif";
+
+body {
+  font-family: $font-family-base;
+}
+
+.display {
+  font-weight: bold;
+  font-size: 5rem;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 3rem;
+  }
+}
+.title5 {
+  font-weight: bold;
+  font-size: 3rem;
+  line-height: 1.2;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 2rem;
+  }
+}
+.title4 {
+  font-weight: bold;
+  font-size: 2rem;
+  line-height: 1.2;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 1.75rem;
+  }
+}
+.title3 {
+  font-weight: bold;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 1.5rem;
+  }
+}
+.title2 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 1.25rem;
+  }
+}
+.title1 {
+  font-weight: bold;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 1.125rem;
+  }
+}
+.body-lg {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 1rem;
+  }
+}
+.body-md {
+  font-size: 1rem;
+  line-height: 1.5;
+  @media (max-width: $phone-breakpoint) {
+    font-size: 0.875rem;
+  }
+}
+.body-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.body-xs {
+  font-size: 0.75rem;
+  line-height: 1.5;
+}

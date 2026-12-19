@@ -1,0 +1,9 @@
+$border-radius: 0.75rem; // 12px, className: rounded
+$border-radius-lg: 1rem; // 16px, className: rounded-3
+$border-radius-xl: 1.5rem; // 24px, className: rounded-4
+$border-radius-pill: 1000px; // 1000px, className: rounded-pill
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+@import "container";
+@import "colors";
+@import "typography";

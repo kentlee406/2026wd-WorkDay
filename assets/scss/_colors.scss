@@ -1,0 +1,47 @@
+$primary-colors: (
+  97: #f1f4fd,
+  90: #d2d9f9,
+  80: #a4b4f3,
+  70: #778eee,
+  60: #4a69e8,
+  40: #1736b5,
+  25: #0e2271,
+);
+
+$secondary-colors: (
+  90: #dcf4e7,
+  70: #87dec5,
+  50: #36c99f,
+  35: #268c6f,
+);
+
+$neutral-colors: (
+  95: #f0f3f5,
+  90: #e0e5b5,
+  85: #d1d9e1,
+  75: #b2bfcc,
+  60: #8599ad,
+  50: #667f99,
+  30: #3d4d5c,
+  10: #141a1f,
+);
+
+$alpha: map-get($primary-colors, 10) alpha(0.6);
+
+$success-colors: (
+  90: #defccf,
+  40: #47c20a,
+  30: #369108,
+);
+
+$danger-colors: (
+  90: #ffd0cc,
+  40: #ff7467,
+  30: #369108,
+);
+
+$warning-colors: (
+  90: #ffeacc,
+  40: #f58f00,
+  30: #b26800,
+);
