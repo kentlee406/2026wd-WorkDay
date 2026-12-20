@@ -38,10 +38,14 @@ a:active {
     background: url(../images/service/banner-bg-pc.png);
   }
   .banner-person {
-    position: absolute;
-    z-index: 1;
-    right: (440/1920) * 100vw;
-    bottom: -8px;
+    display: none;
+    @media (min-width: $phone-breakpoint) {
+      display: block;
+      position: absolute;
+      z-index: 1;
+      right: 22.91vw;
+      bottom: -8px;
+    }
   }
 }
 
