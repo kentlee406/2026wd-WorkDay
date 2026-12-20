@@ -1,6 +1,18 @@
 .cr-black {
   color: map-get($neutral-colors, 10);
 }
+.cr-n50 {
+  color: map-get($neutral-colors, 50);
+}
+.cr-p60 {
+  color: map-get($primary-colors, 60);
+}
+.cr-n95 {
+  color: map-get($neutral-colors, 95);
+}
+.bg-n95 {
+  background-color: map-get($neutral-colors, 95);
+}
 // 漢堡選單 Offcanvas 占滿整頁
 #hanbugerMenu.offcanvas {
   width: 100vw;
@@ -8,4 +20,73 @@
 }
 .btn-border {
   border: 1px solid map-get($neutral-colors, 85);
+}
+
+a:hover {
+  border: 2px dashed map-get($success-colors, 40);
+}
+a:active {
+  border: 2px solid map-get($success-colors, 40);
+}
+
+.service-plan-banner {
+  background: url(../images/service/banner-bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  @media (min-width: $phone-breakpoint) {
+    background: url(../images/service/banner-bg-pc.png);
+  }
+  .banner-person {
+    position: absolute;
+    z-index: 1;
+    right: (440/1920) * 100vw;
+    bottom: -8px;
+  }
+}
+
+.plan {
+  @extend .d-flex, .justify-content-between, .rounded-4, .p-6, .p-md-9;
+  box-shadow: 0px 0px 16px 0px #0000001f;
+}
+
+.plan-hot {
+  @extend .d-flex, .justify-content-between, .rounded-4, .p-6, .p-md-9;
+  border: 2px solid #36c99f;
+}
+
+.plan-subtitle {
+  @extend .body-md, .cr-p60, .mb-2;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 2%;
+}
+.plan-title {
+  @extend .title2, .cr-black, .mb-2;
+  font-weight: 500;
+  line-height: 120%;
+  letter-spacing: 2%;
+}
+.plan-paragraph {
+  @extend .body-md, .cr-black, .mb-2;
+  font-weight: 500;
+  letter-spacing: 2%;
+}
+.plan-list {
+  @extend .body-md, .cr-black, .mb-1;
+  letter-spacing: 2%;
+  &::before {
+    @extend .mb-1;
+    content: "";
+    background: url(../images/service/plan-bullet.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    display: inline-block;
+    margin-right: 8px;
+    width: 14px;
+    height: 14px;
+    position: relative;
+    top: 5px;
+    left: 5px;
+  }
 }
